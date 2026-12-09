@@ -136,7 +136,8 @@ docker compose exec api python -m app.seed   # optional demo data
 Serves the app at `http://localhost:8080` (frontend + same-origin `/api` proxy) with
 migrations applied automatically. Configure secrets and the admin login via a `.env`
 file next to `docker-compose.yml` (Compose refuses to start without `FSDP_SECRET_KEY`) — see [infra/README.md](infra/README.md), which also
-documents the internal Tailscale deployment and the Vercel demo setup.
+documents the internal Tailscale deployment, a public server behind Cloudflare Tunnel
+(with Cloudflare Access and R2 backups), and the Vercel demo setup.
 
 ## Local Development
 
